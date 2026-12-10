@@ -1,6 +1,6 @@
 # Sparsh Shukla
 
-B.Tech CSE, GLA University Mathura (2025–2029) · India
+B.Tech CSE, Institute of Engineering & Technology (2025–2029) · India
 
 I'm a second-year CSE student learning by building. Most of my time goes into full-stack work and, lately, AI / data science — turning course ideas into small projects I can actually run.
 

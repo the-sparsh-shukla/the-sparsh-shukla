@@ -11,6 +11,14 @@
 
 <img src="./assets/id-dashboard.svg?v=2" width="100%" alt="Featured projects and contribution activity illustration" />
 
+## 🚀 Current progress
+
+- **Sparsh Shukla** — Code. Learn. Build.
+- B.Tech CSE, GLA University, Mathura
+- LeetCode [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/): **151 solved** (126 easy, 24 medium, 1 hard) as of 2026-12-10
+- [DSA repo](https://github.com/the-sparsh-shukla/DSA): **279 commits/contributions** — 58 questions pushed by Wabi on 2026-12-10 (412 Fizz Buzz + 57 backfill, one commit per question)
+- 🎯 Daily LeetCode streak in Java, one commit per question, starting 2026-12-11
+
 ## 📊 Live GitHub stats
 
 <div align="center">

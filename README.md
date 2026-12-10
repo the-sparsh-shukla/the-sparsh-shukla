@@ -1,18 +1,41 @@
-# Sparsh Shukla
+<div align="center">
 
-B.Tech CSE, Institute of Engineering & Technology (2025–2029) · India
+<img src="assets/hero.svg" alt="Sparsh Shukla — B.Tech CSE Student | Full Stack Developer | AI-DS Learner" width="100%" />
 
-I'm a second-year CSE student learning by building. Most of my time goes into full-stack work and, lately, AI / data science — turning course ideas into small projects I can actually run.
+<br/>
 
-Code. Learn. Build. Grow.
+<p>
+  <a href="https://github.com/the-sparsh-shukla"><img src="https://img.shields.io/badge/GitHub-the--sparsh--shukla-42D9FF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://leetcode.com/u/sparsh-shukla/"><img src="https://img.shields.io/badge/LeetCode-151_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 151 solved" /></a>
+  <a href="https://github.com/the-sparsh-shukla/DSA"><img src="https://img.shields.io/badge/DSA-279_commits-247BFF?style=for-the-badge" alt="DSA repo 279 commits" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/India-42D9FF?style=flat-square" alt="India" />
+  <img src="https://img.shields.io/badge/B.Tech_CSE-2025--2029-247BFF?style=flat-square" alt="B.Tech CSE 2025-2029" />
+  <img src="https://img.shields.io/badge/Institute_of_Engineering_%26_Technology-FF354F?style=flat-square" alt="Institute of Engineering and Technology" />
+</p>
+
+</div>
+
+> Second-year CSE student at the **Institute of Engineering & Technology** learning by building — full-stack by day, AI / data science by curiosity. I turn course ideas into small projects I can actually run, and I keep a daily LeetCode streak in Java to stay sharp.
+
+<div align="center">
+
+| <img src="https://img.shields.io/badge/%E2%9C%93-151_solved-64E3A5?style=flat-square" alt="151 solved" /> | <img src="https://img.shields.io/badge/Java-Daily_Streak-247BFF?style=flat-square" alt="Java daily" /> | <img src="https://img.shields.io/badge/Full_Stack-42D9FF?style=flat-square" alt="Full stack" /> | <img src="https://img.shields.io/badge/AI_%2F_DS-FF354F?style=flat-square" alt="AI DS" /> |
+|---|---|---|---|
+
+</div>
 
 ---
 
-## What I'm working on
+<div align="center">
 
-- **LeetCode, every day in Java.** I'm at **151 solved** (126 Easy, 24 Medium, 1 Hard) as of 10 Dec 2026. From 11 Dec I'm doing one new problem daily and pushing it the same day.
-- **[DSA](https://github.com/the-sparsh-shukla/DSA)** — my Java solutions, in LeetHub folders, **one question = one commit**. The repo is at **279 commits**. On 10 Dec I pushed 58 questions as 58 separate commits (412 Fizz Buzz plus the 57 I'd solved the day before).
-- **College projects** — DSV-PROJECT for my data visualisation coursework, plus smaller builds below.
+<img src="assets/about-life.svg" alt="About me and interests" width="100%" />
+
+</div>
+
+### Code. Learn. Build. Grow.
 
 ```javascript
 const future = {
@@ -22,33 +45,96 @@ const future = {
 };
 ```
 
-## Stack
+I enjoy turning ideas into practical projects, solving problems, and learning by experimenting. My current direction is full-stack development, with an interest in AI and data science.
 
-Java · Python · TypeScript · JavaScript · C++ · HTML/CSS · Jupyter
+**Build with purpose:** Problem solving • Teamwork • Curiosity • Consistency
+
+---
+
+## ⚡ What I'm working on right now
+
+<div align="center">
+
+|  | LeetCode | DSA on GitHub |
+|---|---|---|
+| **Profile** | [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) | [the-sparsh-shukla/DSA](https://github.com/the-sparsh-shukla/DSA) |
+| **Progress** | **151 solved** — 126 Easy / 24 Medium / 1 Hard <br/>(as of 10 Dec 2026) | **279 commits** |
+| **10 Dec push** | 412 Fizz Buzz + 57 backfill | **58 questions = 58 commits** <br/>one question, one commit |
+| **From 11 Dec** | 1 new problem daily, Java | pushed same day, LeetHub folders |
+
+</div>
+
+No bulk commits. Every accepted solution gets its own folder (`0412-fizz-buzz`, `0066-plus-one`, …), its own Java file, its own README — like LeetHub would do it, so the history actually tells the story.
+
+---
+
+<div align="center">
+
+<img src="assets/stack.svg" alt="Tech stack" width="100%" />
+
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
 
 That's what my repos are actually written in — Java for DSA and college work, Python for scrapers and ML notebooks, TypeScript for the web stuff.
 
-## Selected projects
+---
 
-| Project | Notes |
-|---|---|
-| [DSA](https://github.com/the-sparsh-shukla/DSA) | LeetCode in Java. The daily streak lives here. |
-| [Datum_Website](https://github.com/the-sparsh-shukla/Datum_Website) | TypeScript website |
-| [Student-Performance-Predictor](https://github.com/the-sparsh-shukla/Student-Performance-Predictor) | Jupyter Notebook — performance prediction |
-| [My-Portfolio](https://github.com/the-sparsh-shukla/My-Portfolio) | TypeScript portfolio |
-| [ai_translator](https://github.com/the-sparsh-shukla/ai_translator) | JavaScript translator |
-| [autocorrect_tool](https://github.com/the-sparsh-shukla/autocorrect_tool) | TypeScript autocorrect tool |
-| [Online-Food-Delivery-App](https://github.com/the-sparsh-shukla/Online-Food-Delivery-App) | Java app |
-| [twitter-sentiment-scraper](https://github.com/the-sparsh-shukla/twitter-sentiment-scraper) / [books-web-scraper](https://github.com/the-sparsh-shukla/books-web-scraper) | Python scrapers |
+<div align="center">
 
-All 23 public repos: https://github.com/the-sparsh-shukla?tab=repositories
+<img src="assets/id-dashboard.svg" alt="Featured projects and GitHub dashboard" width="100%" />
 
-## GitHub, by the numbers
+</div>
+
+### Featured projects
+
+<table>
+  <tr>
+    <td><a href="https://github.com/the-sparsh-shukla/DSA"><b>DSA</b></a><br/><sub>LeetCode in Java. The daily streak lives here.</sub></td>
+    <td><a href="https://github.com/the-sparsh-shukla/Datum_Website"><b>Datum_Website</b></a><br/><sub>TypeScript website</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/the-sparsh-shukla/Student-Performance-Predictor"><b>Student-Performance-Predictor</b></a><br/><sub>Jupyter Notebook — performance prediction</sub></td>
+    <td><a href="https://github.com/the-sparsh-shukla/My-Portfolio"><b>My-Portfolio</b></a><br/><sub>TypeScript portfolio</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/the-sparsh-shukla/ai_translator"><b>ai_translator</b></a><br/><sub>JavaScript translator</sub></td>
+    <td><a href="https://github.com/the-sparsh-shukla/autocorrect_tool"><b>autocorrect_tool</b></a><br/><sub>TypeScript autocorrect tool</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/the-sparsh-shukla/Online-Food-Delivery-App"><b>Online-Food-Delivery-App</b></a><br/><sub>Java app</sub></td>
+    <td><a href="https://github.com/the-sparsh-shukla/twitter-sentiment-scraper"><b>twitter-sentiment-scraper</b></a> / <a href="https://github.com/the-sparsh-shukla/books-web-scraper"><b>books-web-scraper</b></a><br/><sub>Python scrapers</sub></td>
+  </tr>
+</table>
+
+<div align="center">
+
+All 23 public repos: <a href="https://github.com/the-sparsh-shukla?tab=repositories"><b>github.com/the-sparsh-shukla</b></a>
+
+</div>
+
+---
+
+## 📊 GitHub, by the numbers
 
 <div align="center">
 
 <a href="https://github.com/the-sparsh-shukla"><img height="165" src="https://github-readme-stats.vercel.app/api?username=the-sparsh-shukla&show_icons=true&hide_border=true&bg_color=070b16&title_color=42d9ff&text_color=f3f6ff&icon_color=247bff" alt="GitHub stats" /></a>
 <a href="https://github.com/the-sparsh-shukla"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=the-sparsh-shukla&layout=compact&hide_border=true&bg_color=070b16&title_color=42d9ff&text_color=f3f6ff" alt="Top languages" /></a>
+
+<br/>
+
+<a href="https://leetcode.com/u/sparsh-shukla/"><img src="https://leetcard.jacobhinkle.com/sparsh-shukla?theme=night&font=IBM%20Plex%20Mono&ext=activity" alt="LeetCode stats" /></a>
+
+<br/>
 
 [![GitHub streak](https://streak-stats.demolab.com?user=the-sparsh-shukla&theme=tokyonight-duo&hide_border=true&background=070B16&ring=247BFF&fire=FF354F&currStreakLabel=42D9FF)](https://github.com/the-sparsh-shukla)
 
@@ -62,9 +148,28 @@ Contribution snake:
 
 </div>
 
-## Find me
+---
 
-- GitHub: https://github.com/the-sparsh-shukla
-- LeetCode: https://leetcode.com/u/sparsh-shukla/
+<div align="center">
+
+<img src="assets/connect.svg" alt="Let's connect" width="100%" />
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/the-sparsh-shukla"><img src="https://img.shields.io/badge/GitHub-the--sparsh--shukla-42D9FF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://leetcode.com/u/sparsh-shukla/"><img src="https://img.shields.io/badge/LeetCode-sparsh--shukla-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+<a href="https://github.com/the-sparsh-shukla/DSA"><img src="https://img.shields.io/badge/DSA-279_commits-247BFF?style=for-the-badge" alt="DSA" /></a>
+
+</div>
+
+<br/>
 
 If you're a student working on something similar — DSA streaks, scrapers, small ML notebooks — open an issue or PR on any repo. Happy to compare notes.
+
+<div align="center">
+
+<sub>Code • Learn • Build • Grow — Sparsh Shukla, Institute of Engineering & Technology (2025–2029)</sub>
+
+</div>

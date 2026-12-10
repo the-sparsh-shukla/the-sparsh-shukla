@@ -127,12 +127,12 @@ All 23 public repos: <a href="https://github.com/the-sparsh-shukla?tab=repositor
 
 <div align="center">
 
-<a href="https://github.com/the-sparsh-shukla"><img height="165" src="https://github-readme-stats.vercel.app/api?username=the-sparsh-shukla&show_icons=true&hide_border=true&bg_color=070b16&title_color=42d9ff&text_color=f3f6ff&icon_color=247bff" alt="GitHub stats" /></a>
-<a href="https://github.com/the-sparsh-shukla"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=the-sparsh-shukla&layout=compact&hide_border=true&bg_color=070b16&title_color=42d9ff&text_color=f3f6ff" alt="Top languages" /></a>
+<a href="https://github.com/the-sparsh-shukla"><img height="165" src="https://github-readme-stats-one.vercel.app/api?username=the-sparsh-shukla&show_icons=true&hide_border=true&bg_color=070b16&title_color=42d9ff&text_color=f3f6ff&icon_color=247bff" alt="GitHub stats" /></a>
+<a href="https://github.com/the-sparsh-shukla"><img height="165" src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=the-sparsh-shukla&layout=compact&hide_border=true&bg_color=070b16&title_color=42d9ff&text_color=f3f6ff" alt="Top languages" /></a>
 
 <br/>
 
-<a href="https://leetcode.com/u/sparsh-shukla/"><img src="https://leetcard.jacobhinkle.com/sparsh-shukla?theme=night&font=IBM%20Plex%20Mono&ext=activity" alt="LeetCode stats" /></a>
+<a href="https://leetcode.com/u/sparsh-shukla/"><img src="https://leetcard.jacoblin.cool/sparsh-shukla?theme=dark" alt="LeetCode stats" /></a>
 
 <br/>
 

@@ -6,8 +6,8 @@
 
 <p>
   <a href="https://github.com/the-sparsh-shukla"><img src="https://img.shields.io/badge/GitHub-the--sparsh--shukla-42D9FF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://leetcode.com/u/sparsh-shukla/"><img src="https://img.shields.io/badge/LeetCode-194_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 194 solved" /></a>
-  <a href="https://github.com/the-sparsh-shukla/DSA"><img src="https://img.shields.io/badge/DSA-326_commits-247BFF?style=for-the-badge" alt="DSA repo 326 commits" /></a>
+  <a href="https://leetcode.com/u/sparsh-shukla/"><img src="https://img.shields.io/badge/LeetCode-195_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 195 solved" /></a>
+  <a href="https://github.com/the-sparsh-shukla/DSA"><img src="https://img.shields.io/badge/DSA-331_commits-247BFF?style=for-the-badge" alt="DSA repo 331 commits" /></a>
 </p>
 
 <p>
@@ -22,7 +22,7 @@
 
 <div align="center">
 
-| <img src="https://img.shields.io/badge/%E2%9C%93-194_solved-64E3A5?style=flat-square" alt="194 solved" /> | <img src="https://img.shields.io/badge/Java-Daily_Streak-247BFF?style=flat-square" alt="Java daily" /> | <img src="https://img.shields.io/badge/Full_Stack-42D9FF?style=flat-square" alt="Full stack" /> | <img src="https://img.shields.io/badge/AI_%2F_DS-FF354F?style=flat-square" alt="AI DS" /> |
+| <img src="https://img.shields.io/badge/%E2%9C%93-195_solved-64E3A5?style=flat-square" alt="195 solved" /> | <img src="https://img.shields.io/badge/Java-Daily_Streak-247BFF?style=flat-square" alt="Java daily" /> | <img src="https://img.shields.io/badge/Full_Stack-42D9FF?style=flat-square" alt="Full stack" /> | <img src="https://img.shields.io/badge/AI_%2F_DS-FF354F?style=flat-square" alt="AI DS" /> |
 |---|---|---|---|
 
 </div>
@@ -58,10 +58,11 @@ I enjoy turning ideas into practical projects, solving problems, and learning by
 |  | LeetCode | DSA on GitHub |
 |---|---|---|
 | **Profile** | [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) | [the-sparsh-shukla/DSA](https://github.com/the-sparsh-shukla/DSA) |
-| **Progress** | **194 solved** — 139 Easy / 54 Medium / 1 Hard <br/>(as of 11 Dec 2026) | **326 commits** |
+| **Progress** | **195 solved** — 140 Easy / 54 Medium / 1 Hard <br/>(as of 12 Dec 2026) | **331 commits** |
 | **10 Dec push** | 412 Fizz Buzz + 57 backfill | **58 questions = 58 commits** <br/>one question, one commit |
 | **11 Dec push** | 383 Ransom Note (Easy, Java) | **1 question = 1 commit** <br/>`0383-ransom-note` |
 | **11 Dec badge run** | 42 accepted in Java — latest 2542 Maximum Subsequence Score (Medium) | **42 questions = 42 commits** <br/>`1768-merge-strings-alternately` … `2542-maximum-subsequence-score` |
+| **12 Dec push** | 704 Binary Search (Easy, Java) | **1 question = 1 commit** <br/>`0704-binary-search` |
 | **From 11 Dec** | 1 new problem daily, Java | pushed same day, LeetHub folders |
 
 </div>
@@ -162,7 +163,7 @@ Contribution snake:
 
 <a href="https://github.com/the-sparsh-shukla"><img src="https://img.shields.io/badge/GitHub-the--sparsh--shukla-42D9FF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://leetcode.com/u/sparsh-shukla/"><img src="https://img.shields.io/badge/LeetCode-sparsh--shukla-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-<a href="https://github.com/the-sparsh-shukla/DSA"><img src="https://img.shields.io/badge/DSA-326_commits-247BFF?style=for-the-badge" alt="DSA" /></a>
+<a href="https://github.com/the-sparsh-shukla/DSA"><img src="https://img.shields.io/badge/DSA-331_commits-247BFF?style=for-the-badge" alt="DSA" /></a>
 
 </div>
 

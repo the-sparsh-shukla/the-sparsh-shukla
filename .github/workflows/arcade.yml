@@ -1,4 +1,4 @@
-name: Generate contribution Tetris game
+name: Generate contribution arcade games
 
 on:
   schedule:
@@ -16,14 +16,14 @@ jobs:
     timeout-minutes: 20
 
     steps:
-      - name: Generate Tetris contribution graph
+      - name: Generate arcade contribution graphs
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: 'tetris'
+          games: 'tetris,pacman,breakout'
           hide_month_labels: 'false'
 
-      - name: Push Tetris SVGs to the output branch
+      - name: Push arcade SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output

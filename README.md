@@ -65,6 +65,34 @@ My last year of commits, playing Tetris — falling pieces line up with my contr
 
 </div>
 
+## 👻 Pac-Man on my contributions
+
+Pac-Man eats my contribution graph while the ghosts give chase.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man game played on my GitHub contribution graph" src="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/pacman-contribution-graph.svg" width="100%" />
+</picture>
+
+</div>
+
+## 🧱 Breakout on my contributions
+
+A ball bounces around breaking my contribution bricks.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/breakout-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/breakout-contribution-graph.svg" />
+  <img alt="Breakout game played on my GitHub contribution graph" src="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/breakout-contribution-graph.svg" width="100%" />
+</picture>
+
+</div>
+
 > Daily DSA progress, streak updates, and every new solution live inside the [DSA repo README](https://github.com/the-sparsh-shukla/DSA#-daily-updation-log) — that's the home of the log, so this profile can stay about the bigger picture.
 
 ---

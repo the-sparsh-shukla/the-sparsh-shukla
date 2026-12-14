@@ -51,25 +51,25 @@ I enjoy turning ideas into practical projects, solving problems, and learning by
 
 ---
 
-## ⚡ What I'm working on right now
+## 🧭 Currently building, learning, exploring
 
-<div align="center">
+I'm in the phase where everything feels connected — a DSA problem teaches a pattern, that pattern shows up in a project, and suddenly a small tool I built for myself becomes something other people can use too.
 
-|  | LeetCode | DSA on GitHub |
-|---|---|---|
-| **Profile** | [sparsh-shukla](https://leetcode.com/u/sparsh-shukla/) | [the-sparsh-shukla/DSA](https://github.com/the-sparsh-shukla/DSA) |
-| **Progress** | **197 solved** — 142 Easy / 54 Medium / 1 Hard <br/>(as of 14 Dec 2026) | **333 commits** |
-| **10 Dec push** | 412 Fizz Buzz + 57 backfill | **58 questions = 58 commits** <br/>one question, one commit |
-| **11 Dec push** | 383 Ransom Note (Easy, Java) | **1 question = 1 commit** <br/>`0383-ransom-note` |
-| **11 Dec badge run** | 42 accepted in Java — latest 2542 Maximum Subsequence Score (Medium) | **42 questions = 42 commits** <br/>`1768-merge-strings-alternately` … `2542-maximum-subsequence-score` |
-| **12 Dec push** | 704 Binary Search (Easy, Java) | **1 question = 1 commit** <br/>`0704-binary-search` |
-| **13 Dec push** | 1844 Replace All Digits with Characters (Easy, Java) | **1 question = 1 commit** <br/>`1844-replace-all-digits-with-characters` |
-| **14 Dec push** | 387 First Unique Character in a String (Easy, Java) | **1 question = 1 commit** <br/>`0387-first-unique-character-in-a-string` |
-| **From 11 Dec** | 1 new problem daily, Java | pushed same day, LeetHub folders |
+- 🛠️ **Small tools that actually run** — Python scrapers, a little dev-toolkit I keep reaching for, and notebooks that turn into predictions you can explain.
+- 🤖 **AI / data science curiosity** — sentiment analysis on a simulated feed, data-driven projects, and learning how models behave on messy, real-world-ish data.
+- 💻 **Web experiments** — TypeScript, JavaScript, and clean UIs, from portfolio pieces to translator and autocorrect experiments.
+- ♻️ **The daily habit** — one new problem a day in Java, solved, understood, and pushed properly. No shortcuts, no bulk dumps — consistency over intensity.
 
-</div>
+```java
+while (studentLife) {
+    solveOneProblem();
+    buildSomethingSmall();
+    pushOneCommit();
+    repeatTomorrow();
+}
+```
 
-No bulk commits. Every accepted solution gets its own folder (`0412-fizz-buzz`, `0066-plus-one`, …), its own Java file, its own README — like LeetHub would do it, so the history actually tells the story.
+> Daily DSA progress, streak updates, and every new solution now live inside the [DSA repo README](https://github.com/the-sparsh-shukla/DSA#-daily-updation-log) — that's the home of the log, so this profile can stay about the bigger picture.
 
 ---
 

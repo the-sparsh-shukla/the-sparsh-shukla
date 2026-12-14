@@ -51,25 +51,21 @@ I enjoy turning ideas into practical projects, solving problems, and learning by
 
 ---
 
-## 🧭 Currently building, learning, exploring
+## 🟪 Contribution Tetris
 
-I'm in the phase where everything feels connected — a DSA problem teaches a pattern, that pattern shows up in a project, and suddenly a small tool I built for myself becomes something other people can use too.
+My last year of commits, playing Tetris — falling pieces line up with my contribution graph.
 
-- 🛠️ **Small tools that actually run** — Python scrapers, a little dev-toolkit I keep reaching for, and notebooks that turn into predictions you can explain.
-- 🤖 **AI / data science curiosity** — sentiment analysis on a simulated feed, data-driven projects, and learning how models behave on messy, real-world-ish data.
-- 💻 **Web experiments** — TypeScript, JavaScript, and clean UIs, from portfolio pieces to translator and autocorrect experiments.
-- ♻️ **The daily habit** — one new problem a day in Java, solved, understood, and pushed properly. No shortcuts, no bulk dumps — consistency over intensity.
+<div align="center">
 
-```java
-while (studentLife) {
-    solveOneProblem();
-    buildSomethingSmall();
-    pushOneCommit();
-    repeatTomorrow();
-}
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/tetris-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/tetris-contribution-graph.svg" />
+  <img alt="Tetris game played on my GitHub contribution graph" src="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/tetris-contribution-graph.svg" width="100%" />
+</picture>
 
-> Daily DSA progress, streak updates, and every new solution now live inside the [DSA repo README](https://github.com/the-sparsh-shukla/DSA#-daily-updation-log) — that's the home of the log, so this profile can stay about the bigger picture.
+</div>
+
+> Daily DSA progress, streak updates, and every new solution live inside the [DSA repo README](https://github.com/the-sparsh-shukla/DSA#-daily-updation-log) — that's the home of the log, so this profile can stay about the bigger picture.
 
 ---
 
@@ -142,14 +138,6 @@ All 23 public repos: <a href="https://github.com/the-sparsh-shukla?tab=repositor
 <br/>
 
 [![GitHub streak](https://streak-stats.demolab.com?user=the-sparsh-shukla&theme=tokyonight-duo&hide_border=true&background=070B16&ring=247BFF&fire=FF354F&currStreakLabel=42D9FF)](https://github.com/the-sparsh-shukla)
-
-</div>
-
-Contribution snake:
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%" />
 
 </div>
 

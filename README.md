@@ -65,31 +65,14 @@ My last year of commits, playing Tetris — falling pieces line up with my contr
 
 </div>
 
-## 👻 Pac-Man on my contributions
 
-Pac-Man eats my contribution graph while the ghosts give chase.
+## 🌙 My year as a skyline
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man game played on my GitHub contribution graph" src="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/pacman-contribution-graph.svg" width="100%" />
-</picture>
-
-</div>
-
-## 🧱 Breakout on my contributions
-
-A ball bounces around breaking my contribution bricks.
+Not a game — my last 52 weeks of GitHub contributions, drawn as a night city. Each building is a week (taller = more contributions that week), and every lit window is a day I actually showed up. The tallest tower on the right is my big December push.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/breakout-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/breakout-contribution-graph.svg" />
-  <img alt="Breakout game played on my GitHub contribution graph" src="https://raw.githubusercontent.com/the-sparsh-shukla/the-sparsh-shukla/output/breakout-contribution-graph.svg" width="100%" />
-</picture>
+<img src="assets/contribution-skyline.svg" alt="Skyline built from my last 52 weeks of GitHub contributions — 667 contributions, 112 active days" width="100%" />
 
 </div>
 

@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://github.com/the-sparsh-shukla"><img src="https://img.shields.io/badge/GitHub-the--sparsh--shukla-42D9FF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://leetcode.com/u/sparsh-shukla/"><img src="https://img.shields.io/badge/LeetCode-204_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 204 solved" /></a>
+  <a href="https://leetcode.com/u/sparsh-shukla/"><img src="https://img.shields.io/badge/LeetCode-205_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 205 solved" /></a>
   <a href="https://github.com/the-sparsh-shukla/DSA"><img src="https://img.shields.io/badge/DSA-333_commits-247BFF?style=for-the-badge" alt="DSA repo 333 commits" /></a>
 </p>
 
@@ -22,7 +22,7 @@
 
 <div align="center">
 
-| <img src="https://img.shields.io/badge/%E2%9C%93-204_solved-64E3A5?style=flat-square" alt="204 solved" /> | <img src="https://img.shields.io/badge/Java-Daily_Streak-247BFF?style=flat-square" alt="Java daily" /> | <img src="https://img.shields.io/badge/Full_Stack-42D9FF?style=flat-square" alt="Full stack" /> | <img src="https://img.shields.io/badge/AI_%2F_DS-FF354F?style=flat-square" alt="AI DS" /> |
+| <img src="https://img.shields.io/badge/%E2%9C%93-205_solved-64E3A5?style=flat-square" alt="205 solved" /> | <img src="https://img.shields.io/badge/Java-Daily_Streak-247BFF?style=flat-square" alt="Java daily" /> | <img src="https://img.shields.io/badge/Full_Stack-42D9FF?style=flat-square" alt="Full stack" /> | <img src="https://img.shields.io/badge/AI_%2F_DS-FF354F?style=flat-square" alt="AI DS" /> |
 |---|---|---|---|
 
 </div>

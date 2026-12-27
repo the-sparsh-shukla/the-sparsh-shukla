@@ -100,11 +100,42 @@ That's what my repos are actually written in — Java for DSA and college work, 
 
 ---
 
+### 🗂️ the repos i keep coming back to
+
 <div align="center">
-
-<img src="assets/id-dashboard.svg" alt="Featured projects and GitHub dashboard" width="100%" />
-
+<sub>four projects, four different moods. a portfolio site, java training, a community website, and my first ml notebook.</sub>
 </div>
+
+<table>
+  <tr>
+    <td width="50%">
+      <b>🌐 <a href="https://github.com/the-sparsh-shukla/My-Portfolio">My-Portfolio</a></b><br/>
+      <sub>Personal portfolio website. the fancier live version of this page, with my projects front and centre instead of just badges.</sub><br/>
+      <sub>typescript · my own corner of the internet</sub>
+    </td>
+    <td width="50%">
+      <b>☕ <a href="https://github.com/the-sparsh-shukla/BridgeLabz_Training_2Y">BridgeLabz Training</a></b><br/>
+      <sub>Java practice and training work from my 2nd year. coursework, practice programs and little projects, all runnable.</sub><br/>
+      <sub>java · dsa · where the practice actually happens</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <b>✦ <a href="https://github.com/the-sparsh-shukla/Datum_Website">Datum Website</a></b><br/>
+      <sub>Website for the Datum community.</sub><br/>
+      <sub>typescript · html · css · js</sub>
+    </td>
+    <td width="50%">
+      <b>🎓 <a href="https://github.com/the-sparsh-shukla/Student-Performance-Predictor">Student Performance Predictor</a></b><br/>
+      <sub>Predicts whether a student will pass or fail from study hours, attendance and background. logistic regression, my first proper ml notebook.</sub><br/>
+      <sub>python · ml · jupyter notebook</sub>
+    </td>
+  </tr>
+</table>
+
+> no fake dashboard picture here anymore. the cards below this section are the real thing. github stats, top languages and my leetcode card pull from the actual accounts, so they update on their own when the services respond.
+>
+> leetcode right now: [211 solved](https://leetcode.com/u/sparsh-shukla/) · 156 Easy · 54 Medium · 1 Hard. still mostly java, still one problem a day.
 
 ### Featured projects
 
